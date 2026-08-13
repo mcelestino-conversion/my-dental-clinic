@@ -1,0 +1,21 @@
+{
+  "name": "calm-and-bright-dental-clinic",
+  "version": "1.0.0",
+  "description": "A one-page dental clinic website designed for anxious patients. University group project.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/render.mjs check",
+    "a11y": "node tools/render.mjs a11y",
+    "readability": "node tools/readability.mjs",
+    "pdf": "node tools/render.mjs pdf"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mcelestino-conversion/my-dental-clinic.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}

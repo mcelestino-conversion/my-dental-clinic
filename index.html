@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calm &amp; Bright Dental Care — Gentle Dentistry in Quezon City</title>
+<meta name="description" content="A gentle dental clinic in Quezon City for people who feel nervous. Cleanings, fillings, and same-day tooth pain relief, explained in plain words.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Calm &amp; Bright Dental Care — Gentle Dentistry in Quezon City">
+<meta property="og:description" content="A gentle dental clinic for people who feel nervous. We explain every step before we start.">
+<meta property="og:type" content="website">
+
+<!--
+  ============================================================
+  PLACEHOLDERS TO SWAP BEFORE SUBMITTING
+  Find and replace these three strings across this file:
+    +63 2 8123 4567          -> the real phone number (display)
+    tel:+63281234567         -> the real phone number (link, digits only)
+    2F Sampaguita Building, 123 Kalayaan Avenue, Diliman, Quezon City 1101
+                             -> the real street address
+  ============================================================
+-->
+
+<!-- Critical CSS: paints the emergency header on the first frame, before the
+     Tailwind CDN finishes compiling. Everything below the fold can wait. -->
+<style>
+  :root{--urgent:#b45309;--brand-900:#0f3d3e;--brand-700:#2b7a78;--mist:#f4f9fa}
+  *{box-sizing:border-box}
+  html{scroll-padding-top:7rem}
+  body{margin:0;background:var(--mist);color:#20323a;font-size:18px;line-height:1.7;
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .eh{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #d8f0ef;
+    box-shadow:0 1px 3px rgba(15,61,62,.08)}
+  .eh-inner{max-width:72rem;margin:0 auto;padding:.875rem 1.25rem;display:flex;flex-wrap:wrap;
+    align-items:center;justify-content:space-between;gap:.75rem}
+  .eh-name{margin:0;font-size:1.375rem;font-weight:800;color:var(--brand-900);letter-spacing:-.01em}
+  .eh-loc{margin:.125rem 0 0;font-size:.95rem;color:#4a6b72}
+  .eh-call{display:inline-flex;align-items:center;gap:.625rem;min-height:56px;padding:.875rem 1.5rem;
+    border-radius:9999px;background:var(--urgent);color:#fff;font-size:1.0625rem;font-weight:700;
+    text-decoration:none;box-shadow:0 2px 8px rgba(180,83,9,.3)}
+  /* Class-level specificity so these survive Tailwind's later-loading stylesheet. */
+  a:focus-visible,button:focus-visible{outline:3px solid var(--brand-700);outline-offset:3px;border-radius:8px}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--brand-900);
+    padding:.75rem 1.25rem;font-weight:700;z-index:100}
+  .skip:focus{left:.5rem;top:.5rem}
+  @media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-brand-900: #0f3d3e;
+    --color-brand-700: #2b7a78;
+    --color-brand-500: #4fa3a1;
+    --color-brand-100: #d8f0ef;
+    --color-brand-50:  #eefaf9;
+    --color-mist:      #f4f9fa;
+    --color-urgent:      #b45309;
+    --color-urgent-dark: #92400e;
+    --color-ink:      #20323a;
+    --color-ink-soft: #4a6b72;
+  }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#services">Skip to our services</a>
+
+<!-- 1. EMERGENCY HEADER -->
+<header class="eh">
+  <div class="eh-inner">
+    <div>
+      <p class="eh-name">Calm &amp; Bright Dental Care</p>
+      <p class="eh-loc">Quezon City, Metro Manila</p>
+    </div>
+    <a class="eh-call hover:bg-urgent-dark" href="tel:+63281234567">
+      <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1z"/>
+      </svg>
+      Call Clinic Emergency Line
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="bg-white">
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 md:grid-cols-2 md:py-16">
+      <div>
+        <p class="mb-3 inline-block rounded-full bg-brand-50 px-4 py-1.5 text-sm font-semibold text-brand-700">
+          Open today &middot; Walk-ins welcome
+        </p>
+        <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-brand-900 md:text-5xl">
+          Gentle dental care for people who feel nervous
+        </h1>
+        <p class="mt-5 max-w-prose text-lg text-ink">
+          You are welcome here. We tell you what we are going to do before we do it,
+          and we stop any time you raise your hand.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#services"
+             class="inline-flex min-h-[52px] items-center rounded-full bg-brand-700 px-6 py-3 font-bold text-white hover:bg-brand-900">
+            See what we do
+          </a>
+          <a href="#visit"
+             class="inline-flex min-h-[52px] items-center rounded-full bg-white px-6 py-3 font-bold text-brand-700 ring-2 ring-brand-100 hover:bg-brand-50">
+            Find us &amp; opening hours
+          </a>
+        </div>
+      </div>
+      <img src="assets/hero-reception.jpg" width="1600" height="1066"
+           alt="The bright, sunny front desk at Calm and Bright Dental Care, with soft cream armchairs, green plants, and a smiling receptionist waiting to greet patients."
+           class="w-full rounded-3xl shadow-lg">
+    </div>
+  </section>
+
+  <!-- 2. SERVICES -->
+  <section id="services" class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <h2 class="text-3xl font-extrabold tracking-tight text-brand-900 md:text-4xl">How we can help</h2>
+    <p class="mt-3 max-w-prose text-lg text-ink-soft">
+      We keep our words simple. Ask us anything at your visit &mdash; there are no silly questions.
+    </p>
+
+    <ul class="mt-10 grid gap-6 md:grid-cols-3">
+
+      <li class="rounded-3xl bg-white p-7 shadow-md ring-1 ring-brand-100">
+        <span class="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
+          <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4.2c-1.6 0-2.3.9-4.2.9-1.6 0-2.8-.7-3.4.8-.8 2 .1 4 .5 6 .3 1.6.4 3.1.6 4.7.2 1.2.5 2.6 1.5 2.6s1.2-1.7 1.4-2.9c.2-1.1.4-2.4 1.6-2.4s1.4 1.3 1.6 2.4c.2 1.2.4 2.9 1.4 2.9s1.3-1.4 1.5-2.6c.2-1.6.3-3.1.6-4.7.4-2 1.3-4 .5-6-.6-1.5-1.8-.8-3.4-.8-1.9 0-2.6-.9-4.2-.9z"/>
+            <path d="M19.1 2.4l.45 1.25 1.25.45-1.25.45-.45 1.25-.45-1.25-1.25-.45 1.25-.45z"/>
+          </svg>
+        </span>
+        <h3 class="text-xl font-bold text-brand-900">Gentle Cleanings</h3>
+        <p class="mt-3 text-ink">
+          We gently clear away the soft, sticky film and the hard buildup on your teeth.
+          Most people feel a small tickle and cool water. A cleaning usually takes 30 to 45 minutes.
+        </p>
+        <p class="mt-4 inline-block rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-700">
+          No needles. No drilling.
+        </p>
+      </li>
+
+      <li class="rounded-3xl bg-white p-7 shadow-md ring-1 ring-brand-100">
+        <span class="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
+          <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l7 2.8v5.4c0 4.4-3 8.5-7 9.6-4-1.1-7-5.2-7-9.6V5.8L12 3z"/>
+            <path d="M8.8 12.1l2.2 2.2 4.2-4.4"/>
+          </svg>
+        </span>
+        <h3 class="text-xl font-bold text-brand-900">Simple Fillings</h3>
+        <p class="mt-3 text-ink">
+          If a tooth has a small hole, we clean it out and fill the space so the tooth feels
+          smooth and solid again. We numb the area first, so most people feel pressure
+          but not sharp pain.
+        </p>
+        <p class="mt-4 inline-block rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-700">
+          We explain each step first.
+        </p>
+      </li>
+
+      <li class="rounded-3xl bg-white p-7 shadow-md ring-1 ring-brand-100">
+        <span class="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
+          <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20.4l-1.3-1.2C6 14.9 3 12 3 8.5 3 5.9 5 4 7.5 4c1.4 0 2.8.7 3.6 1.8l.9 1.2.9-1.2C13.7 4.7 15.1 4 16.5 4 19 4 21 5.9 21 8.5c0 3.5-3 6.4-7.7 10.7L12 20.4z"/>
+          </svg>
+        </span>
+        <h3 class="text-xl font-bold text-brand-900">Tooth Pain Relief</h3>
+        <p class="mt-3 text-ink">
+          Sore tooth? Call us. We will look at it, find out what is causing the pain,
+          and talk through your choices together. We keep slots open each day for people in pain.
+        </p>
+        <p class="mt-4 inline-block rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-700">
+          Same-day slots for pain.
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- COMFORT PROMISES -->
+  <section class="bg-brand-900 py-14 text-white md:py-16">
+    <div class="mx-auto max-w-6xl px-5">
+      <h2 class="text-3xl font-extrabold tracking-tight md:text-4xl">Nervous? You are not alone</h2>
+      <p class="mt-3 max-w-prose text-lg text-brand-100">
+        Many of our patients have put off the dentist for years. Here is what we promise you.
+      </p>
+      <ul class="mt-9 grid gap-6 md:grid-cols-3">
+        <li class="rounded-2xl bg-white/10 p-6">
+          <h3 class="text-lg font-bold">Raise your hand, we stop</h3>
+          <p class="mt-2 text-brand-100">Any time you need a break, lift your hand. We stop right away, no questions asked.</p>
+        </li>
+        <li class="rounded-2xl bg-white/10 p-6">
+          <h3 class="text-lg font-bold">You know the price first</h3>
+          <p class="mt-2 text-brand-100">We tell you what it costs before we start, so there are no surprises at the end.</p>
+        </li>
+        <li class="rounded-2xl bg-white/10 p-6">
+          <h3 class="text-lg font-bold">Bring someone with you</h3>
+          <p class="mt-2 text-brand-100">A friend or family member is welcome to sit with you during your visit.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- 3. PATIENT PRIVACY FOOTER -->
+<footer id="visit" class="bg-white">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
+
+    <div>
+      <h2 class="text-xl font-bold text-brand-900">Visit us</h2>
+      <address class="mt-3 not-italic text-ink">
+        Calm &amp; Bright Dental Care<br>
+        2F Sampaguita Building, 123 Kalayaan Avenue<br>
+        Diliman, Quezon City 1101<br>
+        Philippines
+      </address>
+      <h3 class="mt-6 font-bold text-brand-900">Opening hours</h3>
+      <p class="mt-2 text-ink">
+        Monday to Friday: 9:00 AM &ndash; 6:00 PM<br>
+        Saturday: 9:00 AM &ndash; 3:00 PM<br>
+        Sunday: Closed
+      </p>
+    </div>
+
+    <div>
+      <h2 class="text-xl font-bold text-brand-900">Call us</h2>
+      <p class="mt-3 text-ink">Clinic and emergency line:</p>
+      <a class="mt-2 inline-block text-2xl font-extrabold text-urgent hover:text-urgent-dark"
+         href="tel:+63281234567">+63 2 8123 4567</a>
+      <p class="mt-3 text-ink">
+        In pain after hours? Call the same number. Our on-call dentist will guide you
+        on what to do next.
+      </p>
+    </div>
+
+    <div>
+      <h2 class="text-xl font-bold text-brand-900">Your records are safe with us</h2>
+      <p class="mt-3 text-ink">
+        Your dental records and phone number are kept in a locked cabinet and on a
+        password-protected computer. Only your dentist and trained clinic staff can open them.
+        We never sell your information, and we never share it without your written permission.
+      </p>
+      <p class="mt-3 text-ink">
+        We follow the Data Privacy Act of 2012 (Republic Act 10173). You may ask to see or
+        correct your records at any time &mdash; just tell us at the front desk.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="border-t border-brand-100">
+    <div class="mx-auto max-w-6xl px-5 py-6 text-sm text-ink-soft">
+      <p>&copy; 2026 Calm &amp; Bright Dental Care. All rights reserved.</p>
+      <p class="mt-2">
+        This page is a student project for a university course. Calm &amp; Bright Dental Care is a
+        fictional clinic, and the address and phone number above are examples only.
+        Please do not call them.
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

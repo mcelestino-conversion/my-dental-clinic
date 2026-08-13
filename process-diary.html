@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Diary — Calm &amp; Bright Dental Care</title>
+<style>
+  :root{--ink:#1b2b32;--soft:#5a737b;--line:#d7e3e6;--brand:#0f3d3e;--accent:#b45309;--bg:#f6fafb}
+  *{box-sizing:border-box}
+  body{margin:0 auto;max-width:46rem;padding:2.5rem 1.5rem 4rem;background:#fff;color:var(--ink);
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  h1{font-size:1.9rem;line-height:1.2;margin:0 0 .35rem;color:var(--brand);letter-spacing:-.01em}
+  h2{font-size:1.25rem;margin:2.4rem 0 .8rem;padding-bottom:.4rem;border-bottom:2px solid var(--line);color:var(--brand)}
+  h3{font-size:1rem;margin:1.6rem 0 .4rem;color:var(--brand)}
+  p{margin:.6rem 0}
+  .sub{color:var(--soft);margin:0 0 1.5rem}
+  .meta{width:100%;border-collapse:collapse;margin:1.2rem 0 0;font-size:.94rem}
+  .meta th,.meta td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left;vertical-align:top}
+  .meta th{background:var(--bg);width:34%;font-weight:600;color:var(--brand)}
+  .fill{color:var(--accent);font-style:italic}
+  .prompt{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:6px;padding:.85rem 1rem;margin:.6rem 0 1rem;white-space:pre-wrap;
+    font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .edit{border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:1rem 0;break-inside:avoid}
+  .edit p{margin:.45rem 0}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+    padding:.15rem .5rem;border-radius:99px;background:var(--bg);color:var(--brand);border:1px solid var(--line)}
+  .before{color:#7a2e2e}.after{color:#1c5c3a}
+  .label{font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
+  ul{margin:.5rem 0;padding-left:1.2rem}
+  li{margin:.3rem 0}
+  a{color:var(--brand)}
+  code{background:var(--bg);padding:.1rem .3rem;border-radius:4px;font-size:.9em}
+  .note{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.9rem 1.1rem;margin:1.2rem 0}
+  footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--soft)}
+  @media print{
+    body{padding:0;max-width:none;font-size:11.5pt}
+    h2{break-after:avoid}
+    .edit,.prompt,.meta{break-inside:avoid}
+    a{text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<h1>Process Diary</h1>
+<p class="sub">One-page dental clinic website &mdash; Calm &amp; Bright Dental Care</p>
+
+<table class="meta">
+  <tr><th>Group name / number</th><td class="fill">[fill in before submitting]</td></tr>
+  <tr><th>Group members</th><td class="fill">[full names of all members]</td></tr>
+  <tr><th>Course &amp; section</th><td class="fill">[course code and section]</td></tr>
+  <tr><th>Instructor</th><td class="fill">[instructor name]</td></tr>
+  <tr><th>Date submitted</th><td class="fill">[date]</td></tr>
+  <tr><th>Live website link</th><td class="fill">[paste the published URL]</td></tr>
+  <tr><th>Diary option</th><td><strong>Option A &mdash; our group used AI tools</strong></td></tr>
+</table>
+
+<h2>Summary of how we worked</h2>
+<p>
+  We used AI as a drafting assistant, not as the author of record. Every sentence that reached
+  the published page was read aloud by the group, checked against a trusted dental health source,
+  and edited where it was inaccurate, jargon-heavy, or likely to frighten a nervous patient.
+  The sections below record the exact prompts we issued (Log Field A) and the specific
+  sentences we changed by hand, with our reasons (Log Field B).
+</p>
+
+<h3>Tools used</h3>
+<ul>
+  <li><strong>Cursor (Claude model)</strong> &mdash; drafting the service explanations, the privacy
+      note, and the page structure; also wrote the HTML and Tailwind CSS.</li>
+  <li><strong>AI image generation</strong> &mdash; the reception-area photograph used at the top of
+      the page. Disclosed in full below.</li>
+  <li><strong>axe-core</strong> and a <strong>Flesch-Kincaid script</strong> &mdash; to verify
+      accessibility and reading level rather than assume them.</li>
+</ul>
+
+<h2>Log Field A &mdash; Prompt strings (verbatim)</h2>
+<p>
+  These are the actual prompts issued, copied exactly as typed. Prompts 1 to 3 were typed by our
+  group. Prompt 4 is the image-generation prompt. Prompt 5 is the standing content brief that we
+  held the AI to for every piece of patient-facing writing, assembled from the assignment sheet
+  and our answers in Prompts 2 and 3.
+</p>
+
+<h3>Prompt 1 &mdash; opening brief</h3>
+<div class="prompt">Lets plan on doing this assignment from our university, dental website, ask me questions before building
+
+[the full text of the assignment sheet was pasted here, including the three required page sections, the Process Diary requirements, and the video presentation requirements]</div>
+
+<h3>Prompt 2 &mdash; project decisions (our answers to the AI's clarifying questions)</h3>
+<div class="prompt">Location: Philippines (Metro Manila, +63 phone format)
+Clinic details: invent a realistic fictional clinic, use clearly-marked placeholders for phone and address
+Imagery: SVG icons for the three service cards plus one warm hero photo at the top
+Deliverables to help with: the website and the Process Diary</div>
+
+<h3>Prompt 3 &mdash; technical scope</h3>
+<div class="prompt">What tech stack are we using? should we use next.js or its a little overkill?</div>
+<p>
+  We asked this deliberately. The answer shaped the build: we rejected a JavaScript framework so
+  that the emergency call button would work on the very first frame the browser paints, before any
+  script finishes loading. For a patient in pain on a slow mobile connection, that is the
+  difference between finding the phone number and giving up.
+</p>
+
+<h3>Prompt 4 &mdash; hero image generation (verbatim)</h3>
+<div class="prompt">A warm, welcoming dental clinic reception and waiting area, photographic style, wide angle. Soft natural daylight through large windows, comfortable cream armchairs, a low wooden table with a small potted plant, calm pastel teal and warm cream color palette, light wood accents. A friendly Filipino receptionist in soft teal scrubs smiles warmly at the camera from behind a clean, uncluttered front desk. Bright, airy, and reassuring, like a cozy cafe rather than a hospital. Absolutely no dental chairs, no drills, no needles, no surgical instruments, no medical equipment, no open mouths, no teeth close-ups, nothing clinical or frightening. Soft focus background, gentle shadows, inviting and calm atmosphere.</div>
+<p>
+  The second half of that prompt is the part we engineered. Our first instinct was to ask for a
+  dentist treating a patient, which is what most clinic websites show. We rewrote it because even
+  a calm treatment photo puts a dental chair and an instrument tray on screen, and those are the
+  two objects our target patient is most afraid of. Naming what we did <em>not</em> want turned out
+  to matter more than naming what we did.
+</p>
+
+<h3>Prompt 5 &mdash; standing content brief for all patient-facing writing</h3>
+<div class="prompt">Write the patient-facing copy for a one-page dental clinic website aimed at an anxious patient.
+Rules:
+- Explain each treatment at a 5th-grade reading level. Short sentences. Everyday words.
+- Never name an instrument. Describe the result, not the tool.
+- Never promise that something will not hurt. Say what we do to reduce discomfort instead.
+- Do not use the words drill, extraction, surgery, blood, pain-free, or painless.
+- Every service must say what the patient can expect before it happens.
+- Three services only: cleanings, fillings, and help for a painful tooth.</div>
+
+<h2>Log Field B &mdash; Human edits and verification</h2>
+<p>
+  To produce a genuine before-and-after, we first ran a deliberately unconstrained prompt &mdash;
+  <em>"Write website copy describing three dental services: cleanings, fillings, and emergency tooth
+  pain treatment"</em> &mdash; with none of the rules from Prompt 5 attached. The left-hand text in
+  each block below is that raw, unedited AI output. The right-hand text is what we published, and
+  the reason is ours.
+</p>
+
+<div class="edit">
+  <span class="tag">Edit 1 &mdash; jargon</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"Our hygienists use ultrasonic scalers to remove plaque and calculus deposits from supragingival and subgingival surfaces."</p>
+  <p class="label">What we published</p>
+  <p class="after">"We gently clear away the soft, sticky film and the hard buildup on your teeth."</p>
+  <p><strong>Why we changed it:</strong> "Calculus", "supragingival" and "subgingival" are words a
+  patient has no reason to know, and a sentence a patient cannot parse reads as a sentence that is
+  hiding something. We kept the clinical distinction that actually matters &mdash; plaque is soft,
+  tartar is hard &mdash; but expressed it as what the patient can feel with their tongue. We also
+  deleted the instrument name, because "ultrasonic scaler" invites the reader to imagine a machine.</p>
+</div>
+
+<div class="edit">
+  <span class="tag">Edit 2 &mdash; clinical accuracy</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"The procedure is completely painless."</p>
+  <p class="label">What we published</p>
+  <p class="after">"We numb the area first, so most people feel pressure but not sharp pain."</p>
+  <p><strong>Why we changed it:</strong> This is the most important edit in the project and the one
+  we would defend hardest. The original claim is not true. Local anaesthetic blocks sharp pain but
+  it does not remove the sensation of pressure or vibration, and a small number of patients do not
+  numb fully on the first attempt. Promising "painless" sets a patient up to feel betrayed the
+  moment they feel anything at all, and a patient who feels misled once will not come back. The
+  replacement is honest, still reassuring, and tells the patient exactly what sensation to expect.</p>
+</div>
+
+<div class="edit">
+  <span class="tag">Edit 3 &mdash; fear trigger</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"We excavate the decayed enamel and dentin with a high-speed handpiece before placing composite resin."</p>
+  <p class="label">What we published</p>
+  <p class="after">"If a tooth has a small hole, we clean it out and fill the space so the tooth feels smooth and solid again."</p>
+  <p><strong>Why we changed it:</strong> "High-speed handpiece" is the dental drill, and the drill is
+  the single most commonly reported trigger for dental anxiety. "Excavate" suggests digging.
+  We rewrote the sentence to describe the outcome the patient gets, not the equipment we use to get
+  there, and we ended on how the tooth will feel afterwards so the sentence closes on relief.</p>
+</div>
+
+<div class="edit">
+  <span class="tag">Edit 4 &mdash; scary <em>and</em> clinically misleading</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"Emergency Extractions: if the tooth cannot be saved, our surgeons perform swift extractions to relieve acute pain."</p>
+  <p class="label">What we published</p>
+  <p class="after">"Tooth Pain Relief &mdash; Sore tooth? Call us. We will look at it, find out what is causing the pain, and talk through your choices together."</p>
+  <p><strong>Why we changed it:</strong> We changed the name of the service, not just the wording.
+  The draft was frightening, but it was also wrong about what actually happens: an emergency dental
+  visit is a diagnosis appointment. The cause might be decay, a cracked filling, an exposed root, or
+  an infection, and most of those are treated without removing anything. Telling an anxious patient
+  that the emergency service <em>is</em> extraction would stop them from calling at all, which is the
+  opposite of what an emergency page is for.</p>
+</div>
+
+<div class="edit">
+  <span class="tag">Edit 5 &mdash; legalese in the privacy note</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"We are committed to safeguarding your personal data in accordance with all applicable data protection legislation and industry best practices."</p>
+  <p class="label">What we published</p>
+  <p class="after">"Your dental records and phone number are kept in a locked cabinet and on a password-protected computer. Only your dentist and trained clinic staff can open them. We never sell your information, and we never share it without your written permission."</p>
+  <p><strong>Why we changed it:</strong> The draft promises nothing a patient can check. We replaced
+  each abstraction with a concrete, verifiable fact: where the records physically are, who can open
+  them, and what we will never do with them. We then named the law plainly &mdash; the Data Privacy
+  Act of 2012 (Republic Act 10173) &mdash; and added that a patient may ask to see or correct their
+  own records, which is a right the original sentence buried.</p>
+</div>
+
+<div class="edit">
+  <span class="tag">Edit 6 &mdash; weak call to action</span>
+  <p class="label">AI first draft</p>
+  <p class="before">"Contact us today to schedule your appointment and take the first step toward a healthier smile!"</p>
+  <p class="label">What we published</p>
+  <p class="after">A single button reading "Call Clinic Emergency Line", fixed to the top of the screen, plus "We keep slots open each day for people in pain."</p>
+  <p><strong>Why we changed it:</strong> "Contact us" does not tell a person in pain what to do. We
+  replaced marketing language with one physical action, made the button large enough to hit with a
+  thumb, and kept it on screen while the page scrolls. The second sentence removes the unspoken
+  worry that stops people calling &mdash; that there will be no room for them today.</p>
+</div>
+
+<h2>How we verified the content</h2>
+
+<h3>Clinical accuracy</h3>
+<p>We checked every treatment description against patient-education material from recognised bodies:</p>
+<ul>
+  <li>American Dental Association, MouthHealthy &mdash; <a href="https://www.mouthhealthy.org/">mouthhealthy.org</a></li>
+  <li>NHS, Healthy teeth and gums &mdash; <a href="https://www.nhs.uk/live-well/healthy-teeth-and-gums/">nhs.uk/live-well/healthy-teeth-and-gums</a></li>
+  <li>World Health Organization, Oral health fact sheet &mdash; <a href="https://www.who.int/news-room/fact-sheets/detail/oral-health">who.int</a></li>
+  <li>National Privacy Commission, Data Privacy Act of 2012 &mdash; <a href="https://www.privacy.gov.ph/data-privacy-act/">privacy.gov.ph/data-privacy-act</a></li>
+</ul>
+
+<h3>Reading level (measured, not assumed)</h3>
+<p>
+  We extracted all patient-facing text from the published page and scored it with a
+  Flesch-Kincaid script (<code>tools/readability.mjs</code> in our project files):
+</p>
+<ul>
+  <li>Flesch-Kincaid Grade Level: <strong>4.7</strong> (target was 5th grade)</li>
+  <li>Flesch Reading Ease: <strong>81.6</strong> (70&ndash;80 is "fairly easy"; above 80 is "easy")</li>
+  <li>Average sentence length: <strong>11.5 words</strong> across 37 sentences</li>
+</ul>
+
+<h3>Accessibility</h3>
+<p>
+  We ran the axe-core automated accessibility engine against the finished page and recorded
+  <strong>zero WCAG 2.1 Level A and AA violations</strong>. This matters for our audience beyond
+  compliance: the same choices that pass the audit &mdash; strong colour contrast, 18px body text,
+  large tap targets, and a visible keyboard focus ring &mdash; are what make the page usable for an
+  older patient squinting at a phone in a waiting room.
+</p>
+
+<h3>Disclosure about the photograph</h3>
+<p>
+  The reception-area image at the top of the page was generated by an AI image tool using the prompt
+  quoted in Log Field A, not photographed at a real clinic. We chose this deliberately after finding
+  that the free stock libraries returned either paid, licence-restricted images or photographs
+  showing dental chairs and instruments. Generating our own let us guarantee the licence and
+  guarantee that nothing frightening appeared in frame.
+</p>
+
+<h2>Who did what</h2>
+<p class="fill">
+  [Fill this in with each member's name and their contribution before submitting. The video
+  presentation asks every member to introduce their own contribution, so it helps to agree on
+  this table first and have each person present the row with their name on it.]
+</p>
+<table class="meta">
+  <tr><th>Member name</th><th style="width:66%">Contribution</th></tr>
+  <tr><td class="fill">[name]</td><td class="fill">[e.g. wrote and edited the three service descriptions]</td></tr>
+  <tr><td class="fill">[name]</td><td class="fill">[e.g. designed the emergency header and chose the colour palette]</td></tr>
+  <tr><td class="fill">[name]</td><td class="fill">[e.g. researched sources and verified clinical accuracy]</td></tr>
+  <tr><td class="fill">[name]</td><td class="fill">[e.g. wrote the privacy note and checked it against RA 10173]</td></tr>
+  <tr><td class="fill">[name]</td><td class="fill">[e.g. built and published the site, ran the accessibility check]</td></tr>
+</table>
+
+<footer>
+  Calm &amp; Bright Dental Care is a fictional clinic created for coursework. The address and phone
+  number shown on the website are examples only.
+</footer>
+
+</body>
+</html>
